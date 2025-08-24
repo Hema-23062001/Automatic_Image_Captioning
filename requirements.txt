@@ -1,0 +1,11 @@
+torch>=1.9.0
+torchvision>=0.10.0
+transformers>=4.20.0
+datasets>=2.0.0
+pandas
+numpy
+nltk
+scikit-learn
+matplotlib
+tqdm
+rouge-score
